@@ -4,15 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PARKat • Download</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" type="image/png" href="./PARKat.png" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
-
 <body>
-
 <header>
   <div class="nav">
     <a class="brand" href="index.html">
-      <img src="./PARKat.png" alt="PARKat logo" class="logo">
+      <img src="./PARKat.png" alt="PARKat logo" class="logo" />
       <span>PARKat</span>
     </a>
 
@@ -24,51 +23,66 @@
     </div>
 
     <div class="controls">
-      <span class="pill"><span data-i18n="pill_research"></span></span>
       <button class="btn" id="langToggle" type="button">EN</button>
     </div>
   </div>
 </header>
 
 <main>
-
-  <div class="hero">
+  <section class="hero">
     <h1 data-i18n="download_title"></h1>
     <p class="subtitle" data-i18n="download_subtitle"></p>
-  </div>
+  </section>
 
-  <div class="grid">
+  <section class="card">
+    <h2 data-i18n="download_step1_title"></h2>
+    <p data-i18n="download_step1_text"></p>
 
-    <!-- INSTALL APP -->
-    <div class="card">
-      <h2 data-i18n="download_step1_title"></h2>
-      <p data-i18n="download_step1_text"></p>
+    <div class="storeBadgeRow">
+      <a
+        class="storeBadgeLink"
+        href="https://play.google.com/store/apps/details?id=gr.ntua.parkat_app"
+        target="_blank"
+        rel="noopener"
+        aria-label="Google Play"
+      >
+        <img
+          src="./GetItOnGooglePlay_Badge_Web_color_Greek.svg"
+          alt="Λήψη από το Google Play"
+          class="storeBadge badge-el"
+        />
+        <img
+          src="./GetItOnGooglePlay_Badge_Web_color_English.svg"
+          alt="Get it on Google Play"
+          class="storeBadge badge-en"
+        />
+      </a>
 
-      <div class="storeBadgeWrap">
-        <a
-          class="storeBadgeLink"
-          href="https://play.google.com/store/apps/details?id=gr.ntua.parkat_app"
-          target="_blank"
-          rel="noopener"
-          aria-label="Google Play"
-        >
-          <img
-            src="./GetItOnGooglePlay_Badge_Web_color_Greek.svg"
-            alt="Λήψη από το Google Play"
-            class="storeBadge badge-el"
-          >
-          <img
-            src="./GetItOnGooglePlay_Badge_Web_color_English.svg"
-            alt="Get it on Google Play"
-            class="storeBadge badge-en"
-          >
-        </a>
-
-        <p class="storeNote" data-i18n="download_badge_note"></p>
-      </div>
+      <!-- TODO: Replace href with final Apple App Store listing URL (e.g. https://apps.apple.com/app/idXXXXXXXXXX) -->
+      <a
+        class="storeBadgeLink"
+        href="https://apps.apple.com/app/idTODO_PARKAT_APP_ID"
+        target="_blank"
+        rel="noopener"
+        aria-label="App Store"
+      >
+        <img
+          src="./DownloadOnAppStore_Badge_EL.svg"
+          alt="Λήψη από το App Store"
+          class="storeBadge badge-el"
+        />
+        <img
+          src="./DownloadOnAppStore_Badge_EN.svg"
+          alt="Download on the App Store"
+          class="storeBadge badge-en"
+        />
+      </a>
     </div>
 
-    <!-- BEFORE START -->
+    <p class="storeNote" data-i18n="download_badge_note"></p>
+  </section>
+
+  <section class="twoCol" style="margin-top: 16px;">
     <div class="card">
       <h2 data-i18n="download_step2_title"></h2>
       <ol class="steps">
@@ -78,7 +92,6 @@
       </ol>
     </div>
 
-    <!-- DURING USE -->
     <div class="card">
       <h2 data-i18n="download_step3_title"></h2>
       <ol class="steps">
@@ -88,37 +101,34 @@
         <li data-i18n="download_step3_d"></li>
       </ol>
     </div>
+  </section>
 
-    <!-- NOTE -->
-    <div class="card">
-      <h2 data-i18n="download_note_title"></h2>
-      <p data-i18n="download_note_text"></p>
+  <section class="dividerSection">
+    <div class="twoCol">
+      <div>
+        <h2 data-i18n="download_note_title"></h2>
+        <p data-i18n="download_note_text"></p>
+      </div>
+
+      <div>
+        <h2 data-i18n="download_contact_title"></h2>
+        <p data-i18n="download_contact_text"></p>
+        <p>
+          <a class="inlineLink" href="mailto:kvakrinou@mail.ntua.gr">kvakrinou@mail.ntua.gr</a>
+        </p>
+      </div>
     </div>
-
-    <!-- CONTACT FOR TESTERS -->
-    <div class="card small">
-      <h2 data-i18n="download_contact_title"></h2>
-      <p data-i18n="download_contact_text"></p>
-      <p style="margin-top:8px;">
-        📧 <a href="mailto:kvakrinou@mail.ntua.gr">kvakrinou@mail.ntua.gr</a>
-      </p>
-    </div>
-
-  </div>
-
+  </section>
 </main>
 
 <footer>
   <div class="footerInner">
     <span data-i18n="footer_left"></span>
-    <span>
-      <a href="privacy.html" data-i18n="footer_privacy"></a>
-    </span>
+    <span><a href="privacy.html" data-i18n="footer_privacy"></a></span>
   </div>
 </footer>
 
-<script src="download-i18n.js?v=4"></script>
-<script src="app.js?v=2"></script>
-
+<script src="download-i18n.js?v=8"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

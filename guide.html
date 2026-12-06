@@ -1,17 +1,17 @@
-<!-- guide.html -->
 <!doctype html>
 <html lang="el">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PARKat • User guide</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" type="image/png" href="./PARKat.png" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
 <header>
   <div class="nav">
     <a class="brand" href="index.html">
-      <img src="./PARKat.png" alt="PARKat logo" class="logo">
+      <img src="./PARKat.png" alt="PARKat logo" class="logo" />
       <span>PARKat</span>
     </a>
 
@@ -23,67 +23,114 @@
     </div>
 
     <div class="controls">
-      <span class="pill"><span data-i18n="pill_research"></span></span>
       <button class="btn" id="langToggle" type="button">EN</button>
     </div>
   </div>
 </header>
 
 <main>
-  <div class="hero">
+  <section class="hero">
     <h1 data-i18n="guide_title"></h1>
     <p class="subtitle" data-i18n="guide_subtitle"></p>
-  </div>
+  </section>
 
-  <div class="grid">
-    <div class="card">
-      <h2 data-i18n="g1_title"></h2>
-      <ol class="steps">
-        <li data-i18n="g1_s1"></li>
-        <li data-i18n="g1_s2"></li>
-        <li data-i18n="g1_s3"></li>
-        <li data-i18n="g1_s4"></li>
-        <li data-i18n="g1_s5"></li>
-        <li data-i18n="g1_s6"></li>
-      </ol>
+  <!-- Section 1: First-Time Setup & Permissions -->
+  <section class="prose">
+    <h2 data-i18n="g1_title"></h2>
+    <ol class="steps">
+      <li data-i18n="g1_s1"></li>
+      <li data-i18n="g1_s2"></li>
+      <li data-i18n="g1_s3"></li>
+      <li data-i18n="g1_s4"></li>
+    </ol>
+    <div class="noticeBox" style="margin-bottom: 0;">
+      <p data-i18n="g1_safety"></p>
+    </div>
+  </section>
+
+  <!-- Section 2: Two Ways to Record Trips -->
+  <section class="dividerSection">
+    <h2 data-i18n="g2_title"></h2>
+    <p class="sectionLead" data-i18n="g2_intro"></p>
+
+    <div class="twoCol">
+      <div class="card">
+        <h3 data-i18n="g2_auto_title"></h3>
+        <p data-i18n="g2_auto_desc"></p>
+        <ol class="steps">
+          <li data-i18n="g2_auto_s1"></li>
+          <li data-i18n="g2_auto_s2"></li>
+          <li data-i18n="g2_auto_s3"></li>
+          <li data-i18n="g2_auto_s4"></li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3 data-i18n="g2_manual_title"></h3>
+        <p data-i18n="g2_manual_desc"></p>
+        <ol class="steps">
+          <li data-i18n="g2_manual_s1"></li>
+          <li data-i18n="g2_manual_s2"></li>
+          <li data-i18n="g2_manual_s3"></li>
+          <li data-i18n="g2_manual_s4"></li>
+        </ol>
+        <p style="font-size: 14px;" data-i18n="g2_manual_delete"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: End-of-Trip Questions & Destination -->
+  <section class="dividerSection prose">
+    <h2 data-i18n="g3_title"></h2>
+    <p data-i18n="g3_intro"></p>
+    <ul class="plainList">
+      <li data-i18n="g3_q1"></li>
+      <li data-i18n="g3_q2"></li>
+      <li data-i18n="g3_q3"></li>
+      <li data-i18n="g3_q4"></li>
+      <li data-i18n="g3_dest"></li>
+    </ul>
+  </section>
+
+  <!-- Section 4: Exploring the App Tabs -->
+  <section class="dividerSection">
+    <h2 data-i18n="g4_title"></h2>
+    <p class="sectionLead" data-i18n="g4_intro"></p>
+
+    <div class="tabList">
+      <div class="tabRow">
+        <strong data-i18n="g4_tab1_name"></strong>
+        <span data-i18n="g4_tab1_desc"></span>
+      </div>
+      <div class="tabRow">
+        <strong data-i18n="g4_tab2_name"></strong>
+        <span data-i18n="g4_tab2_desc"></span>
+      </div>
+      <div class="tabRow">
+        <strong data-i18n="g4_tab3_name"></strong>
+        <span data-i18n="g4_tab3_desc"></span>
+      </div>
+      <div class="tabRow">
+        <strong data-i18n="g4_tab4_name"></strong>
+        <span data-i18n="g4_tab4_desc"></span>
+      </div>
+      <div class="tabRow">
+        <strong data-i18n="g4_tab5_name"></strong>
+        <span data-i18n="g4_tab5_desc"></span>
+      </div>
     </div>
 
-    <div class="card">
-      <h2 data-i18n="g2_title"></h2>
-      <ol class="steps">
-        <li data-i18n="g2_s1"></li>
-        <li data-i18n="g2_s2"></li>
-        <li data-i18n="g2_s3"></li>
-        <li data-i18n="g2_s4"></li>
-      </ol>
-    </div>
-
-    <div class="card small">
-      <h2 data-i18n="g3_title"></h2>
-      <ul>
-        <li data-i18n="g3_a"></li>
-        <li data-i18n="g3_b"></li>
-        <li data-i18n="g3_c"></li>
-      </ul>
-    </div>
-
-    <div class="card small">
-      <h2 data-i18n="g4_title"></h2>
-      <ul>
-        <li data-i18n="g4_a"></li>
-        <li data-i18n="g4_b"></li>
-        <li data-i18n="g4_c"></li>
-      </ul>
-    </div>
-
-    <div class="card small">
-      <h2 data-i18n="g5_title"></h2>
+    <div class="noticeBox">
+      <h3 data-i18n="g5_title"></h3>
       <p data-i18n="g5_text"></p>
-      <a class="btn primary" href="privacy.html" data-i18n="g5_cta"></a>
+      <p style="margin-top: 10px;">
+        <a class="inlineLink" href="privacy.html" data-i18n="g5_cta"></a>
+      </p>
     </div>
-  </div>
+  </section>
 
-  <div class="section">
+  <!-- Section 5: FAQ -->
+  <section class="dividerSection">
     <h2 data-i18n="faq_title"></h2>
 
     <div class="faq">
@@ -106,8 +153,13 @@
         <summary data-i18n="faq_q4"></summary>
         <p data-i18n="faq_a4"></p>
       </details>
+
+      <details class="faqItem">
+        <summary data-i18n="faq_q5"></summary>
+        <p data-i18n="faq_a5"></p>
+      </details>
     </div>
-  </div>
+  </section>
 </main>
 
 <footer>
@@ -124,51 +176,74 @@ const I18N = {
     nav_download: "Λήψη",
     nav_guide: "Οδηγίες χρήσης",
     nav_privacy: "Πολιτική Απορρήτου",
-    pill_research: "Research experiment",
 
     guide_title: "Οδηγίες χρήσης",
-    guide_subtitle: "Ακολούθησε τα βήματα για να καταγράψεις σωστά μια διαδρομή και τη διαδικασία στάθμευσης.",
+    guide_subtitle: "Πώς ρυθμίζεις τις άδειες, πώς καταγράφονται αυτόματα ή χειροκίνητα οι διαδρομές σου και πώς τις ελέγχεις πριν από την αποστολή.",
 
-    g1_title: "Πριν ξεκινήσεις",
-    g1_s1: "Βεβαιώσου ότι έχεις αρκετή μπαταρία και σταθερή σύνδεση.",
-    g1_s2: "Ενεργοποίησε την τοποθεσία (GPS) στο κινητό.",
-    g1_s3: "Ρύθμισε την άδεια τοποθεσίας σε «Να επιτρέπεται πάντα», ώστε η καταγραφή να συνεχίζεται στο παρασκήνιο ενώ οδηγείς και χρησιμοποιείς εφαρμογές πλοήγησης ή μουσικής.",
-    g1_s4: "Τοποθέτησε το κινητό σε σταθερή βάση κοντά σου (π.χ. σε βάση αυτοκινήτου ή σε σταθερή επιφάνεια) ώστε να καταγράφονται σωστά τα δεδομένα κίνησης.",
-    g1_s5: "Ξεκίνα την καταγραφή πριν αρχίσεις να οδηγείς.",
-    g1_s6: "Για λόγους ασφάλειας, μην χρησιμοποιείς το κινητό κατά την οδήγηση.",
+    g1_title: "1. Αρχική ρύθμιση και άδειες",
+    g1_s1: "Άνοιξε το PARKat μετά την εγκατάσταση και αποδέξου τη Συγκατάθεση (έκδοση 2026-09-21).",
+    g1_s2: "Παραχώρησε τις απαιτούμενες άδειες: Τοποθεσία («Να επιτρέπεται πάντα»), Φυσική Δραστηριότητα / Κίνηση, Σύνδεση με αυτοκίνητο (Android Auto / CarPlay / Bluetooth), Ειδοποιήσεις και (σε Android) Χωρίς περιορισμούς μπαταρίας.",
+    g1_s3: "Μπορείς να ελέγχεις ξανά την κατάσταση των αδειών ανά πάσα στιγμή από το κουμπί Ρυθμίσεις επάνω δεξιά στην Αρχική οθόνη.",
+    g1_s4: "Στην ίδια επάνω μπάρα βρίσκονται επίσης το κουμπί Βοήθειας (?) και η εναλλαγή γλώσσας (EL / EN).",
+    g1_safety: "Οδική ασφάλεια: Τοποθέτησε το κινητό σε σταθερή βάση ή επιφάνεια στο αυτοκίνητο και μην χειρίζεσαι ποτέ το κινητό όσο οδηγείς.",
 
-    g2_title: "Κατά τη διαδρομή",
-    g2_s1: "Πάτησε ΕΝΑΡΞΗ ΔΙΑΔΡΟΜΗΣ όταν ξεκινήσεις να οδηγείς.",
-    g2_s2: "Όταν αρχίσεις να ψάχνεις για στάθμευση, πάτησε ΕΝΑΡΞΗ ΑΝΑΖΗΤΗΣΗΣ ΣΤΑΘΜΕΥΣΗΣ.",
-    g2_s3: "Μόλις βρεις θέση και σταματήσεις, πάτησε ΒΡΗΚΑ ΠΑΡΚΙΝΓΚ.",
-    g2_s4: "Όταν φτάσεις στον προορισμό σου πεζός, πάτησε ΤΕΛΟΣ ΔΙΑΔΡΟΜΗΣ.",
+    g2_title: "2. Δύο τρόποι καταγραφής διαδρομής",
+    g2_intro: "Η αυτόματη καταγραφή είναι η προτεινόμενη επιλογή για καθημερινή χρήση, ενώ η χειροκίνητη παραμένει διαθέσιμη όποτε τη χρειάζεσαι.",
 
-    g3_title: "Στο τέλος της διαδρομής - Απάντησε τις σύντομες ερωτήσεις",
-    g3_a: "Σκοπός διαδρομής (π.χ. εργασία, αγορές, αναψυχή): Μας βοηθά να κατανοήσουμε πώς διαφοροποιείται η συμπεριφορά αναζήτησης στάθμευσης ανάλογα με τον λόγο μετακίνησης.",
-    g3_b: "Τύπος στάθμευσης (π.χ. επί πληρωμή, δωρεάν, παράνομη, εκτός οδού/γκαράζ): Επιτρέπει τη σύγκριση διαφορετικών επιλογών στάθμευσης και την επίδρασή τους στη διάρκεια αναζήτησης.",
-    g3_c: "Εξοικείωση με την περιοχή (κλίμακα 1–5): Δείχνει κατά πόσο η προηγούμενη γνώση της περιοχής επηρεάζει τον χρόνο και τον τρόπο εύρεσης θέσης στάθμευσης.",
+    g2_auto_title: "Α. Αυτόματη καταγραφή (Προτεινόμενη)",
+    g2_auto_desc: "Το PARKat ανιχνεύει αυτόματα στο παρασκήνιο πότε ξεκινά η οδήγηση και πότε σταθμεύεις, μέσω αναγνώρισης κίνησης και σύνδεσης με το αυτοκίνητο. Κάθε διαδρομή αποθηκεύεται πρώτα τοπικά στις «Εκκρεμείς» με ειδοποίηση. Όταν σταθμεύσεις με ασφάλεια:",
+    g2_auto_s1: "Έλεγξε τη διαδρομή στον χάρτη (ή διέγραψέ την αν ήταν εσφαλμένη, αν δεν έγινε με αυτοκίνητο ή αν ήσουν συνεπιβάτης).",
+    g2_auto_s2: "Χρησιμοποίησε τη μπάρα κύλισης και τα βέλη για να ορίσεις το σημείο όπου ξεκίνησε η αναζήτηση στάθμευσης («Έναρξη αναζήτησης στάθμευσης»).",
+    g2_auto_s3: "Επίλεξε τον τελικό προορισμό σου μέσω αναζήτησης διεύθυνσης ή τοποθετώντας καρφίτσα στον χάρτη.",
+    g2_auto_s4: "Απάντησε στις 4 σύντομες ερωτήσεις και πάτησε αποθήκευση (η διαδρομή αποστέλλεται αμέσως ή παραμένει στην ουρά τοπικά μέχρι να υπάρχει σύνδεση στο διαδίκτυο).",
 
-    g4_title: "Συμβουλές για καλύτερη ποιότητα δεδομένων",
-    g4_a: "Μην κλείνεις την εφαρμογή κατά την καταγραφή. Μπορείς να τη διατηρήσεις στο παρασκήνιο (background) ενώ οδηγείς.",
-    g4_b: "Απόφυγε περιορισμούς εξοικονόμησης ενέργειας (battery saver) που μπορεί να διακόψουν το GPS ή την καταγραφή στο παρασκήνιο.",
-    g4_c: "Αν γίνει κάποιο λάθος στην καταγραφή (π.χ. ξεχάσεις να πατήσεις κάποιο κουμπί), μπορείς να επιλέξεις «Διαγραφή διαδρομής» ώστε να μην αποθηκευτούν εσφαλμένα δεδομένα.",
+    g2_manual_title: "Β. Χειροκίνητη καταγραφή",
+    g2_manual_desc: "Πάτησε το κεντρικό μωβ κουμπί «Καταγραφή» στην κάτω μπάρα και προχώρησε στα 4 στάδια (αφού έχεις σταθμεύσει ή χωρίς να κρατάς το κινητό εν κινήσει):",
+    g2_manual_s1: "ΕΝΑΡΞΗ ΔΙΑΔΡΟΜΗΣ όταν ξεκινάς να οδηγείς.",
+    g2_manual_s2: "ΕΝΑΡΞΗ ΑΝΑΖΗΤΗΣΗΣ ΣΤΑΘΜΕΥΣΗΣ όταν πλησιάζεις στον προορισμό σου και αρχίζεις να ψάχνεις θέση.",
+    g2_manual_s3: "ΒΡΗΚΑ ΠΑΡΚΙΝΓΚ μόλις σταθμεύσεις και ξεκινήσεις να περπατάς προς τον προορισμό σου.",
+    g2_manual_s4: "ΤΕΛΟΣ ΔΙΑΔΡΟΜΗΣ όταν φτάσεις στον τελικό προορισμό, όπου επιβεβαιώνεις τον προορισμό και απαντάς στις 4 ερωτήσεις.",
+    g2_manual_delete: "Αν ξεκινήσεις χειροκίνητη καταγραφή κατά λάθος, επίλεξε «Διαγραφή Διαδρομής».",
 
-    g5_title: "Απόρρητο & Δικαιώματα",
-    g5_text: "Δες λεπτομέρειες για συλλογή δεδομένων, αποθήκευση και διαγραφή.",
-    g5_cta: "Άνοιξε το Privacy Policy",
+    g3_title: "3. Ερωτήσεις τέλους διαδρομής και προορισμός",
+    g3_intro: "Πριν από την οριστική αποθήκευση κάθε διαδρομής συμπληρώνονται 4 σύντομες ερωτήσεις και ο τελικός προορισμός:",
+    g3_q1: "Σκοπός διαδρομής: Σπίτι, Εργασία, Αγορές, Αναψυχή, Προσωπικό.",
+    g3_q2: "Τύπος στάθμευσης: Παρά την οδό δωρεάν, Παρά την οδό επί πληρωμή, Παράνομη παρά την οδό, Εκτός οδού / Γκαράζ.",
+    g3_q3: "Χρήση πλοήγησης: Ναι / Όχι (αν χρησιμοποιήθηκε εφαρμογή πλοήγησης κατά τη διαδρομή).",
+    g3_q4: "Εξοικείωση με την περιοχή: Κλίμακα 1–5.",
+    g3_dest: "Προορισμός: Επιλογή του τελικού σημείου προορισμού με αναζήτηση διεύθυνσης ή καρφίτσα στον χάρτη.",
+
+    g4_title: "4. Καρτέλες της εφαρμογής",
+    g4_intro: "Η κάτω γραμμή πλοήγησης περιλαμβάνει πέντε βασικές ενότητες:",
+    g4_tab1_name: "Αρχική",
+    g4_tab1_desc: "Εμφανίζει το ανώνυμο αναγνωριστικό σου (user_XXXXXX), το εβδομαδιαίο σερί καταγραφής και την κάρτα της πιο πρόσφατης διαδρομής. Επάνω δεξιά βρίσκονται οι Ρυθμίσεις, η Βοήθεια (?) και η γλώσσα (EL/EN).",
+    g4_tab2_name: "Διαδρομές (Η δραστηριότητά μου)",
+    g4_tab2_desc: "Περιλαμβάνει δύο υποκαρτέλες: «Διαδρομές» (χρονολόγιο με χάρτη, κοινοποίηση/αποθήκευση διαφανούς PNG εικόνας διαδρομής και δυνατότητα επεξεργασίας ή διαγραφής εντός 7 ημερών από την αποστολή) και «Στατιστικά» (μέσος/μέγιστος/συνολικός χρόνος αναζήτησης, απόσταση από στάθμευση έως προορισμό, συνολική απόσταση και γράφημα των 5 τελευταίων διαδρομών).",
+    g4_tab3_name: "Καταγραφή",
+    g4_tab3_desc: "Το κεντρικό μωβ κουμπί για την έναρξη χειροκίνητης καταγραφής διαδρομής.",
+    g4_tab4_name: "Εκκρεμείς",
+    g4_tab4_desc: "Τοπικές διαδρομές που περιμένουν έλεγχο από εσένα ή αποστολή μόλις υπάρξει σύνδεση στο διαδίκτυο, με μετρητή εκκρεμών διαδρομών.",
+    g4_tab5_name: "Κατάταξη",
+    g4_tab5_desc: "Ανώνυμη κατάταξη συμμετεχόντων βάσει πλήθους διαδρομών και συνολικού χρόνου αναζήτησης στάθμευσης (μόνο με user_XXXXXX, χωρίς χάρτες ή συντεταγμένες).",
+
+    g5_title: "Απόρρητο και συγκατάθεση",
+    g5_text: "Όλες οι λεπτομέρειες για τα συλλεγόμενα δεδομένα, την ασφάλεια, τη μη υγειονομική χρήση αισθητήρων κίνησης και τα δικαιώματά σου περιγράφονται στην Πολιτική Απορρήτου.",
+    g5_cta: "Άνοιγμα Πολιτικής Απορρήτου",
 
     faq_title: "Συχνές ερωτήσεις (FAQ)",
-    faq_q1: "Πρέπει να επιλέξω 'Always allow location';",
-    faq_a1: "Ναι. Η άδεια τοποθεσίας στο παρασκήνιο («Να επιτρέπεται πάντα») είναι απαραίτητη ώστε η εφαρμογή να καταγράφει σωστά τη διαδρομή ενώ λειτουργεί στο background. Χωρίς αυτήν, η καταγραφή μπορεί να διακοπεί ή να είναι ελλιπής.",
-    faq_q2: "Τι γίνεται αν ξεχάσω να πατήσω Start cruising;",
-    faq_a2: "Η σωστή σήμανση των φάσεων είναι σημαντική για την ερευνητική ανάλυση. Αν ξεχάσεις να πατήσεις κάποιο απαιτούμενο κουμπί, παρακαλούμε διέγραψε τη διαδρομή μέσω της επιλογής «Διαγραφή διαδρομής», ώστε να μην αποθηκευτούν εσφαλμένα δεδομένα.",
-    faq_q3: "Θα καταναλώνει μπαταρία;",
-    faq_a3: "Ναι, η χρήση GPS/αισθητήρων αυξάνει την κατανάλωση. Προτείνεται φόρτιση ή επαρκής μπαταρία πριν το trip.",
-    faq_q4: "Πώς μπορώ να ζητήσω διαγραφή δεδομένων;",
-    faq_a4: "Δες το Privacy Policy και στείλε email στο contact address που αναφέρεται εκεί.",
+    faq_q1: "Γιατί χρειάζεται το PARKat τοποθεσία «Πάντα», κίνηση/δραστηριότητα, σύνδεση αυτοκινήτου και εξαίρεση μπαταρίας;",
+    faq_a1: "Οι άδειες αυτές είναι απαραίτητες ώστε η αυτόματη ανίχνευση να ξεκινά και να ολοκληρώνει αξιόπιστα τις διαδρομές αυτοκινήτου στο παρασκήνιο. Χωρίς αυτές, η καταγραφή ενδέχεται να μην ξεκινήσει αυτόματα ή να διακοπεί.",
+    faq_q2: "Τι γίνεται αν ξεχάσω να ανοίξω την εφαρμογή πριν οδηγήσω ή να σημειώσω πότε άρχισα να ψάχνω πάρκινγκ;",
+    faq_a2: "Με την αυτόματη ανίχνευση η διαδρομή καταγράφεται χωρίς να ανοίξεις την εφαρμογή και ορίζεις το σημείο έναρξης αναζήτησης στάθμευσης εκ των υστέρων στις «Εκκρεμείς». Επίσης, μπορείς να επεξεργαστείς μια ήδη ανεβασμένη διαδρομή για έως 7 ημέρες.",
+    faq_q3: "Τι γίνεται αν το PARKat καταγράψει διαδρομή ενώ δεν οδηγούσα εγώ (π.χ. λεωφορείο, ταξί ή συνεπιβάτης);",
+    faq_a3: "Κάθε αυτόματη διαδρομή παραμένει πρώτα τοπικά στη συσκευή σου, στην καρτέλα «Εκκρεμείς». Απλώς πάτησε Διαγραφή πριν την αποστολή, ώστε να ανεβαίνουν μόνο διαδρομές όπου οδηγούσες αυτοκίνητο.",
+    faq_q4: "Καταναλώνει μπαταρία η εφαρμογή;",
+    faq_a4: "Κατά τη διάρκεια ενεργής καταγραφής, το GPS και οι αισθητήρες αυξάνουν τη χρήση μπαταρίας. Στο Android, η ρύθμιση «Χωρίς περιορισμούς» αποτρέπει το λειτουργικό σύστημα από το να διακόπτει απροειδοποίητα μια καταγραφή.",
+    faq_q5: "Πώς μπορώ να επεξεργαστώ ή να διαγράψω μια διαδρομή ή όλα τα δεδομένα μου;",
+    faq_a5: "Μπορείς να επεξεργαστείς ή να διαγράψεις οποιαδήποτε ανεβασμένη διαδρομή μέσα από την καρτέλα «Διαδρομές» εντός 7 ημερών από την αποστολή. Για παλαιότερες διαδρομές ή πλήρη διαγραφή δεδομένων, στείλε email στο kvakrinou@mail.ntua.gr αναφέροντας το ανώνυμο αναγνωριστικό user_XXXXXX που εμφανίζεται στην Αρχική οθόνη.",
 
-    footer_left: "© PARKat – DSAIT",
-    footer_privacy: "Privacy Policy"
+    footer_left: "© PARKat – DSAIT, NTUA",
+    footer_privacy: "Πολιτική Απορρήτου"
   },
 
   en: {
@@ -176,71 +251,78 @@ const I18N = {
     nav_download: "Download",
     nav_guide: "User guide",
     nav_privacy: "Privacy Policy",
-    pill_research: "Research experiment",
 
     guide_title: "User guide",
-    guide_subtitle: "Follow these steps to record a trip and the parking-search process correctly.",
+    guide_subtitle: "How to configure permissions, record trips automatically or manually, and review each trip before uploading.",
 
-    g1_title: "Before you start",
-    g1_s1: "Make sure you have enough battery and a stable connection.",
-    g1_s2: "Enable Location (GPS) on your phone.",
-    g1_s3: "Set location permission to “Allow all the time” so that recording continues in the background while you drive and use navigation or music apps.",
-    g1_s4: "Place your phone in a stable position near you (e.g., phone holder or fixed surface) so that motion data can be recorded accurately.",
-    g1_s5: "Start the trip before you begin driving.",
-    g1_s6: "For safety reasons, do not interact with the phone while driving.",
+    g1_title: "1. First-time setup & permissions",
+    g1_s1: "Open PARKat after installing and accept Informed Consent (version 2026-09-21).",
+    g1_s2: "Grant the requested permissions: Location (“Allow all the time”), Physical Activity / Motion, Car connection (Android Auto / CarPlay / Bluetooth), Notifications, and (on Android) Unrestricted battery.",
+    g1_s3: "You can re-check permission status anytime using the Settings button at the top right of the Home screen.",
+    g1_s4: "The same top bar provides the Help (?) guide and the language switch (EL / EN).",
+    g1_safety: "Road safety: Place your phone securely on a mount or stable surface and never hold or interact with your phone while driving.",
 
-    g2_title: "During the trip",
-    g2_s1: "Tap START TRIP when you begin driving.",
-    g2_s2: "When you start searching for parking, tap START CRUISING.",
-    g2_s3: "Once you find a space and stop, tap PARKING FOUND.",
-    g2_s4: "When you arrive at your destination on foot, tap END TRIP.",
+    g2_title: "2. Two ways to record trips",
+    g2_intro: "Automatic recording is recommended for everyday driving, while manual recording remains available whenever you prefer direct control.",
 
-    g3_title: "End-of-trip - Answer the short questions",
-    g3_a: "Trip purpose (e.g., work, shopping, leisure): This helps us understand how parking-search behavior differs depending on why you are travelling.",
-    g3_b: "Parking type (e.g., on-street free, on-street paid, illegal, off-street/garage): This allows us to compare different parking choices and their impact on search duration and driving patterns.",
-    g3_c: "Familiarity with the area (scale 1–5): This indicates whether prior knowledge of the area influences how quickly and efficiently parking is found.",
+    g2_auto_title: "A. Automatic recording (Recommended)",
+    g2_auto_desc: "PARKat detects driving start and parking in the background via motion/activity recognition and car connection. Completed trips are saved locally first under Pending and trigger a notification. When parked:",
+    g2_auto_s1: "Inspect the route on the map (or delete it if it is wrong, was not by car, or you were not the driver).",
+    g2_auto_s2: "Use the slider and arrow buttons to mark where parking search started.",
+    g2_auto_s3: "Select your final destination via address search or by dropping a pin on the map.",
+    g2_auto_s4: "Complete the 4 short questions and save (uploads immediately, or queues locally until an internet connection is available).",
 
-    g4_title: "Tips for better data quality",
-    g4_a: "Do not force-close the app while recording. You may keep it running in the background while driving.",
-    g4_b: "Avoid battery saver restrictions that may interrupt GPS or background recording.",
-    g4_c: "If a recording error occurs (e.g., you forget to press a button), you may select 'Delete trip' so that incorrect data is not stored.",
+    g2_manual_title: "B. Manual recording",
+    g2_manual_desc: "Tap the center purple Record button in the bottom bar and advance through the 4 phases:",
+    g2_manual_s1: "START TRIP when you begin driving.",
+    g2_manual_s2: "START CRUISING when near your destination and looking for parking.",
+    g2_manual_s3: "PARKING FOUND after parking, as you walk to your destination.",
+    g2_manual_s4: "END TRIP upon arriving at your destination, then confirm your destination and answer the 4 questions.",
+    g2_manual_delete: "Use Delete Trip if a manual recording was started by mistake.",
 
-    g5_title: "Privacy & rights",
-    g5_text: "Read details about data collection, storage, and deletion.",
+    g3_title: "3. End-of-trip questions & destination",
+    g3_intro: "Before saving any trip, you confirm your final destination and answer 4 brief questions:",
+    g3_q1: "Trip purpose: Home, Work, Shopping, Leisure, Personal.",
+    g3_q2: "Parking type: On-street free, On-street paid, On-street illegal, Off-street / Garage.",
+    g3_q3: "Navigation tool use: Yes / No.",
+    g3_q4: "Area familiarity: Scale 1–5.",
+    g3_dest: "Final destination: Selected by address search or by placing a pin on the map.",
+
+    g4_title: "4. Exploring the app tabs",
+    g4_intro: "The bottom navigation bar gives access to five areas:",
+    g4_tab1_name: "Home",
+    g4_tab1_desc: "Shows your anonymous user ID (user_XXXXXX), weekly recording streak, and most recent trip card. Header buttons at top right open Settings, Help (?), and Language (EL/EN).",
+    g4_tab2_name: "Activity",
+    g4_tab2_desc: "Includes two sub-tabs: Trips (chronological map timeline, transparent PNG route sharing/saving, and Edit or Delete within 7 days of upload) and Stats (average, max, and total cruising time, parking-to-destination distance, total distance, and last 5 trips chart).",
+    g4_tab3_name: "Record",
+    g4_tab3_desc: "Center purple button for starting a manual trip recording.",
+    g4_tab4_name: "Pending",
+    g4_tab4_desc: "Local trips awaiting your review or queued offline for upload, with an item counter badge.",
+    g4_tab5_name: "Leaderboard",
+    g4_tab5_desc: "Anonymous ranking by trip count and total cruising time (displays only user_XXXXXX IDs, never routes or coordinates).",
+
+    g5_title: "Privacy & consent",
+    g5_text: "Full details on collected data, security controls, non-health motion usage, and your GDPR rights are available in the Privacy Policy.",
     g5_cta: "Open Privacy Policy",
 
     faq_title: "FAQ",
-    faq_q1: "Do I need to set location permission to 'Always'?",
-    faq_a1: "Yes. Background location permission ('Allow all the time') is required for the app to correctly record trips while running in the background. Without it, recording may stop or become incomplete.",
-    faq_q2: "What if I forget to tap Start cruising?",
-    faq_a2: "Accurate phase labeling is important for the research analysis. If you forget to press a required button (e.g., Start cruising), please delete the trip using the 'Delete trip' option so that incorrect data is not stored.",
-    faq_q3: "Will it drain battery?",
-    faq_a3: "Yes, GPS/sensors increase battery use. We recommend charging or having sufficient battery before a trip.",
-    faq_q4: "How can I request data deletion?",
-    faq_a4: "Check the Privacy Policy and email the contact address listed there.",
+    faq_q1: "Why does PARKat need “Always” location, activity/motion, car connection, and unrestricted battery?",
+    faq_a1: "These permissions are needed for reliable background automatic trip detection. Without them, trips may fail to start or stop automatically.",
+    faq_q2: "What if I forget to open the app before driving, or forget to mark when I started searching?",
+    faq_a2: "Automatic detection records the trip without opening the app, and you set the cruising start point afterward in Pending. You can also edit an uploaded trip for up to 7 days.",
+    faq_q3: "What if PARKat records a trip when I wasn't driving (e.g., bus, taxi, or passenger)?",
+    faq_a3: "All automatic trips stay locally on your device in Pending first. Simply tap Delete so only your own car-driving trips are uploaded.",
+    faq_q4: "Will it drain battery?",
+    faq_a4: "GPS and sensors increase battery usage during active trips. Keeping battery optimization unrestricted on Android helps prevent the system from breaking recordings midway.",
+    faq_q5: "How can I edit or delete a trip or all my data?",
+    faq_a5: "You can edit or delete any uploaded trip directly in the Activity tab within 7 days of upload. For older trips or full data deletion, email kvakrinou@mail.ntua.gr with your anonymous user_XXXXXX ID shown on the Home screen.",
 
-    footer_left: "© PARKat – DSAIT",
+    footer_left: "© PARKat – DSAIT, NTUA",
     footer_privacy: "Privacy Policy"
   }
 };
 window.I18N = I18N;
 </script>
-
-<script src="app.js?v=2"></script>
-
-<style>
-/* tiny page-specific styling */
-.steps { margin: 10px 0 0; padding-left: 18px; color: var(--muted); }
-.faq { display: grid; gap: 10px; margin-top: 10px; }
-.faqItem {
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 10px 12px;
-  background: rgba(255,255,255,.03);
-}
-.faqItem summary { cursor: pointer; color: var(--text); font-weight: 600; }
-.faqItem p { margin: 8px 0 0; color: var(--muted); }
-</style>
-
+<script src="app.js?v=3"></script>
 </body>
 </html>

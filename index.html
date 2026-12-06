@@ -1,17 +1,17 @@
-<!-- index.html -->
 <!doctype html>
 <html lang="el">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PARKat</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" type="image/png" href="./PARKat.png" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
 <header>
   <div class="nav">
     <a class="brand" href="index.html">
-      <img src="./PARKat.png" alt="PARKat logo" class="logo">
+      <img src="./PARKat.png" alt="PARKat logo" class="logo" />
       <span>PARKat</span>
     </a>
 
@@ -23,59 +23,78 @@
     </div>
 
     <div class="controls">
-      <span class="pill"><span data-i18n="pill_research"></span></span>
       <button class="btn" id="langToggle" type="button">EN</button>
     </div>
   </div>
 </header>
 
 <main>
-  <div class="hero">
+  <section class="hero">
     <h1 data-i18n="home_title"></h1>
     <p class="subtitle" data-i18n="home_subtitle"></p>
-  </div>
-
-  <div class="grid">
-    <div class="card">
-      <h2 data-i18n="home_quicklinks_title"></h2>
-      <ul>
-        <li><a href="download.html" data-i18n="home_quicklinks_download"></a></li>
-        <li><a href="guide.html" data-i18n="home_quicklinks_guide"></a></li>
-        <li><a href="privacy.html" data-i18n="home_quicklinks_privacy"></a></li>
-      </ul>
+    <div class="heroActions">
+      <a class="btn primary" href="download.html" data-i18n="home_cta_download"></a>
+      <a class="btn" href="guide.html" data-i18n="home_cta_guide"></a>
     </div>
+  </section>
 
+  <section class="twoCol">
     <div class="card">
       <h2 data-i18n="home_highlevel_title"></h2>
-      <ul>
+      <ul class="plainList">
         <li data-i18n="home_highlevel_1"></li>
         <li data-i18n="home_highlevel_2"></li>
         <li data-i18n="home_highlevel_3"></li>
       </ul>
     </div>
 
-    <div class="card small">
+    <div class="card">
       <h2 data-i18n="home_for_testers_title"></h2>
       <p data-i18n="home_for_testers_text"></p>
+      <p data-i18n="home_for_testers_sub"></p>
       <a class="btn primary" href="download.html" data-i18n="home_for_testers_cta"></a>
     </div>
+  </section>
 
-    <div class="card small">
-      <h2 data-i18n="home_privacy_title"></h2>
-      <p data-i18n="home_privacy_text"></p>
-      <a class="btn" href="privacy.html" data-i18n="home_privacy_cta"></a>
+  <section class="dividerSection">
+    <h2 data-i18n="home_features_title"></h2>
+    <p class="sectionLead" data-i18n="home_features_intro"></p>
+
+    <div class="featureGrid">
+      <div class="featureItem">
+        <h3 data-i18n="home_feat_1_title"></h3>
+        <p data-i18n="home_feat_1_text"></p>
+      </div>
+      <div class="featureItem">
+        <h3 data-i18n="home_feat_2_title"></h3>
+        <p data-i18n="home_feat_2_text"></p>
+      </div>
+      <div class="featureItem">
+        <h3 data-i18n="home_feat_3_title"></h3>
+        <p data-i18n="home_feat_3_text"></p>
+      </div>
+      <div class="featureItem">
+        <h3 data-i18n="home_feat_4_title"></h3>
+        <p data-i18n="home_feat_4_text"></p>
+      </div>
     </div>
+  </section>
 
-    <div class="card small">
-      <h2 data-i18n="home_contact_title"></h2>
-      <p data-i18n="home_contact_text"></p>
+  <section class="dividerSection">
+    <div class="twoCol">
+      <div>
+        <h2 data-i18n="home_privacy_title"></h2>
+        <p data-i18n="home_privacy_text"></p>
+        <p><a class="inlineLink" href="privacy.html" data-i18n="home_privacy_cta"></a></p>
+      </div>
+
+      <div>
+        <h2 data-i18n="home_contact_title"></h2>
+        <p data-i18n="home_contact_text"></p>
+        <p><a class="inlineLink" href="mailto:kvakrinou@mail.ntua.gr">kvakrinou@mail.ntua.gr</a></p>
+      </div>
     </div>
-  </div>
-
-  <div class="section">
-    <h2 data-i18n="home_note_title"></h2>
-    <p data-i18n="home_note_text"></p>
-  </div>
+  </section>
 </main>
 
 <footer>
@@ -92,62 +111,74 @@ const I18N = {
     nav_download: "Λήψη",
     nav_guide: "Οδηγίες χρήσης",
     nav_privacy: "Πολιτική Απορρήτου",
-    pill_research: "Research experiment",
     home_title: "PARKat",
-    home_subtitle: "Εφαρμογή συλλογής δεδομένων κινητικότητας για ανάλυση συμπεριφοράς αναζήτησης στάθμευσης.",
-    home_quicklinks_title: "Χρήσιμα links",
-    home_quicklinks_download: "Πώς κατεβάζω/εγκαθιστώ την εφαρμογή",
-    home_quicklinks_guide: "Πώς χρησιμοποιώ την εφαρμογή",
-    home_quicklinks_privacy: "Privacy Policy",
+    home_subtitle: "Εφαρμογή συλλογής δεδομένων κινητικότητας για τη μελέτη της συμπεριφοράς αναζήτησης στάθμευσης, με αυτόματη ή χειροκίνητη καταγραφή διαδρομών σε Android & iOS.",
+    home_cta_download: "Λήψη εφαρμογής",
+    home_cta_guide: "Οδηγίες χρήσης",
     home_highlevel_title: "Τι καταγράφει η εφαρμογή;",
-    home_highlevel_1: "Τοποθεσία (GPS) και χρονική σήμανση της διαδρομής",
-    home_highlevel_2: "Δεδομένα κίνησης συσκευής (π.χ. accelerometer) για ερευνητική ανάλυση",
-    home_highlevel_3: "Σύντομες ερωτήσεις στο τέλος της διαδρομής",
-    home_for_testers_title: "Για testers",
-    home_for_testers_text: "Αν συμμετέχεις στο πείραμα, θα λάβεις σύνδεσμο για εγκατάσταση μέσω Google Play.",
-    home_for_testers_cta: "Οδηγίες λήψης",
-    home_privacy_title: "Απόρρητο",
-    home_privacy_text: "Δες πώς συλλέγονται, αποθηκεύονται και διαγράφονται τα δεδομένα.",
-    home_privacy_cta: "Δες το Privacy Policy",
+    home_highlevel_1: "Ακριβή τοποθεσία (GPS), ταχύτητα, ακρίβεια και χρονικές σημάνσεις κατά τη διάρκεια των καταγεγραμμένων διαδρομών (αυτόματων ή χειροκίνητων).",
+    home_highlevel_2: "Κίνηση συσκευής και μεταβάσεις μεταξύ οδήγησης και πεζής μετακίνησης, αποκλειστικά για την έναρξη/λήξη καταγραφής αυτοκινήτου και την ταξινόμηση φάσεων, και ποτέ για δεδομένα υγείας ή άσκησης.",
+    home_highlevel_3: "Τελικό προορισμό και 4 σύντομες ερωτήσεις μετά τη διαδρομή, αφού πρώτα ελέγξεις και επιβεβαιώσεις τη διαδρομή στις «Εκκρεμείς».",
+    home_for_testers_title: "Για συμμετέχοντες",
+    home_for_testers_text: "Η εφαρμογή είναι διαθέσιμη για Android (Google Play) και iOS (App Store).",
+    home_for_testers_sub: "Μετά την εγκατάσταση, ανοίγεις μία φορά την εφαρμογή, αποδέχεσαι τη συγκατάθεση και ελέγχεις τις απαιτούμενες άδειες.",
+    home_for_testers_cta: "Οδηγίες λήψης & ρύθμισης",
+    home_features_title: "Βασικές λειτουργίες",
+    home_features_intro: "Η ροή καταγραφής έχει σχεδιαστεί ώστε να μην απαιτείται χειρισμός του κινητού κατά την οδήγηση και να διατηρείς τον έλεγχο πριν από κάθε αποστολή.",
+    home_feat_1_title: "Αυτόματη & χειροκίνητη καταγραφή",
+    home_feat_1_text: "Η αυτόματη καταγραφή ανιχνεύει πότε οδηγείς και πότε σταθμεύεις στο παρασκήνιο, χωρίς να ανοίξεις την εφαρμογή. Υπάρχει επίσης επιλογή χειροκίνητης καταγραφής.",
+    home_feat_2_title: "Έλεγχος στις «Εκκρεμείς»",
+    home_feat_2_text: "Κάθε διαδρομή αποθηκεύεται πρώτα τοπικά. Όταν παρκάρεις, ορίζεις πού ξεκίνησε η αναζήτηση στάθμευσης και τον προορισμό σου, ή διαγράφεις διαδρομές όπου δεν οδηγούσες εσύ.",
+    home_feat_3_title: "Η δραστηριότητά μου & Στατιστικά",
+    home_feat_3_text: "Χάρτες διαδρομών, προσωπικοί χρόνοι αναζήτησης, εβδομαδιαίο σερί καταγραφής, εξαγωγή διαφανούς PNG διαδρομής και δυνατότητα επεξεργασίας ή διαγραφής για 7 ημέρες.",
+    home_feat_4_title: "Ανώνυμη κατάταξη",
+    home_feat_4_text: "Σύγκρινε τον αριθμό διαδρομών και τον συνολικό χρόνο αναζήτησης στην καρτέλα «Κατάταξη» με τυχαίο ανώνυμο αναγνωριστικό (user_XXXXXX).",
+    home_privacy_title: "Απόρρητο και συγκατάθεση",
+    home_privacy_text: "Τα δεδομένα συλλέγονται αποκλειστικά για ακαδημαϊκή έρευνα στο ΕΜΠ με ρητή συγκατάθεση (έκδοση 2026-09-21). Δεν συλλέγονται ονόματα ή email.",
+    home_privacy_cta: "Ανάγνωση Πολιτικής Απορρήτου",
     home_contact_title: "Επικοινωνία",
-    home_contact_text: "Για ερωτήσεις σχετικά με δεδομένα ή διαγραφή λογαριασμού: kvakrinou@mail.ntua.gr",
-    home_note_title: "Σημείωση",
-    home_note_text: "Για λεπτομέρειες σχετικά με δικαιώματα χρήστη και διαγραφή δεδομένων, δες το Privacy Policy.",
-    footer_left: "© PARKat – DSAIT",
-    footer_privacy: "Privacy Policy"
+    home_contact_text: "Για απορίες σχετικά με τη συμμετοχή στο πείραμα, τεχνικά ζητήματα ή αιτήματα διαγραφής δεδομένων:",
+    footer_left: "© PARKat – DSAIT, NTUA",
+    footer_privacy: "Πολιτική Απορρήτου"
   },
   en: {
     nav_home: "Home",
     nav_download: "Download",
     nav_guide: "User guide",
     nav_privacy: "Privacy Policy",
-    pill_research: "Research experiment",
     home_title: "PARKat",
-    home_subtitle: "A research app that collects mobility data to analyze searching for parking behavior.",
-    home_quicklinks_title: "Quick links",
-    home_quicklinks_download: "How to install the app",
-    home_quicklinks_guide: "How to use the app",
-    home_quicklinks_privacy: "Privacy Policy",
-    home_highlevel_title: "What we collect?",
-    home_highlevel_1: "Precise location (GPS) and trip timestamps",
-    home_highlevel_2: "Device motion data (e.g., accelerometer) for research analysis",
-    home_highlevel_3: "Short end-of-trip questions",
-    home_for_testers_title: "For testers",
-    home_for_testers_text: "If you are part of the experiment, you will receive a private Google Play link to install the app.",
-    home_for_testers_cta: "Download instructions",
-    home_privacy_title: "Privacy",
-    home_privacy_text: "Learn how data is collected, stored, and deleted.",
-    home_privacy_cta: "Open Privacy Policy",
+    home_subtitle: "Mobility data collection app for studying real-world parking search behavior, with automatic or manual trip recording on Android & iOS.",
+    home_cta_download: "Download the app",
+    home_cta_guide: "User guide",
+    home_highlevel_title: "What does the app record?",
+    home_highlevel_1: "Precise GPS location, speed, accuracy, and timestamps during recorded trips (automatic or manual).",
+    home_highlevel_2: "Device motion and driving/walking activity transitions, used solely to start and stop car-trip recording and classify phases, never for health or fitness.",
+    home_highlevel_3: "Final destination and 4 short post-trip questions after you review and confirm each trip in Pending.",
+    home_for_testers_title: "For participants",
+    home_for_testers_text: "PARKat is available on both Android (Google Play) and iOS (App Store).",
+    home_for_testers_sub: "After installing, open the app once to accept Informed Consent and enable the permissions required for trip detection.",
+    home_for_testers_cta: "Download & setup instructions",
+    home_features_title: "Key features",
+    home_features_intro: "Recording is designed to run without interacting with your phone while driving, while keeping every trip local until you review it.",
+    home_feat_1_title: "Automatic and manual recording",
+    home_feat_1_text: "Automatic background detection captures car trips without opening the app beforehand. You can also record any trip manually.",
+    home_feat_2_title: "Local-first Pending review",
+    home_feat_2_text: "Completed trips stay on your device under Pending until you mark where parking search started, pick your destination, or delete passenger and non-car trips.",
+    home_feat_3_title: "My Activity and personal stats",
+    home_feat_3_text: "View chronological route maps, parking-search statistics, your weekly recording streak, share transparent PNG route graphics, and edit or delete uploaded trips for 7 days.",
+    home_feat_4_title: "Anonymous leaderboard",
+    home_feat_4_text: "See aggregate trip counts and total cruising time across participants under random user_XXXXXX IDs, without sharing routes or coordinates.",
+    home_privacy_title: "Privacy and consent",
+    home_privacy_text: "Data is collected solely for academic research at NTUA under explicit informed consent (version 2026-09-21). No names or email addresses are collected.",
+    home_privacy_cta: "Read the Privacy Policy",
     home_contact_title: "Contact",
-    home_contact_text: "For data-related questions or deletion requests: kvakrinou@mail.ntua.gr",
-    home_note_title: "Note",
-    home_note_text: "For user rights and data deletion, please read the Privacy Policy.",
-    footer_left: "© PARKat – DSAIT",
+    home_contact_text: "For questions about participating in the study, technical issues, or data deletion requests:",
+    footer_left: "© PARKat – DSAIT, NTUA",
     footer_privacy: "Privacy Policy"
   }
 };
-window.I18N = I18N; 
+window.I18N = I18N;
 </script>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

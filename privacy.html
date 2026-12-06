@@ -4,13 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PARKat • Privacy Policy</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" type="image/png" href="./PARKat.png" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
 <header>
   <div class="nav">
     <a class="brand" href="index.html">
-      <img src="./PARKat.png" alt="PARKat logo" class="logo">
+      <img src="./PARKat.png" alt="PARKat logo" class="logo" />
       <span>PARKat</span>
     </a>
 
@@ -22,20 +23,19 @@
     </div>
 
     <div class="controls">
-      <span class="pill"><span data-i18n="pill_research"></span></span>
       <button class="btn" id="langToggle" type="button">EN</button>
     </div>
   </div>
 </header>
 
 <main>
-  <div class="hero">
+  <section class="hero">
     <h1 data-i18n="privacy_title"></h1>
     <p class="subtitle" data-i18n="privacy_subtitle"></p>
-  </div>
+  </section>
 
-  <div class="section">
-    <p class="subtitle" style="margin-top:0">
+  <article class="prose">
+    <p class="metaLine">
       <strong data-i18n="privacy_effective_label"></strong>
       <span data-i18n="privacy_effective_value"></span>
     </p>
@@ -46,6 +46,8 @@
       <li data-i18n="pp_1_b"></li>
       <li data-i18n="pp_1_c"></li>
       <li data-i18n="pp_1_d"></li>
+      <li data-i18n="pp_1_e"></li>
+      <li data-i18n="pp_1_f"></li>
     </ul>
 
     <h2 data-i18n="pp_2_title"></h2>
@@ -53,32 +55,38 @@
 
     <h2 data-i18n="pp_3_title"></h2>
     <p data-i18n="pp_3_text"></p>
+    <p data-i18n="pp_3_maps"></p>
 
     <h2 data-i18n="pp_4_title"></h2>
     <ul>
       <li data-i18n="pp_4_a"></li>
       <li data-i18n="pp_4_b"></li>
       <li data-i18n="pp_4_c"></li>
+      <li data-i18n="pp_4_d"></li>
     </ul>
 
     <h2 data-i18n="pp_5_title"></h2>
     <p data-i18n="pp_5_text"></p>
 
-    <div class="card" style="margin-top:14px">
-      <h2 style="margin-top:0" data-i18n="pp_delete_title"></h2>
-      <p data-i18n="pp_delete_text"></p>
-      <p style="margin-bottom:0">
+    <div class="noticeBox">
+      <h2 data-i18n="pp_delete_title"></h2>
+      <p data-i18n="pp_delete_intro"></p>
+      <ul>
+        <li data-i18n="pp_delete_inapp"></li>
+        <li data-i18n="pp_delete_email"></li>
+      </ul>
+      <p style="margin-bottom: 0;">
         <span class="kbd" data-i18n="pp_contact_label"></span>
-        <span data-i18n="pp_contact_value"></span>
+        <a class="inlineLink" href="mailto:kvakrinou@mail.ntua.gr" data-i18n="pp_contact_value"></a>
       </p>
     </div>
 
-    <h2 data-i18n="pp_6_title"></h2>
-    <p data-i18n="pp_6_text"></p>
-
     <h2 data-i18n="pp_7_title"></h2>
     <p data-i18n="pp_7_text"></p>
-  </div>
+
+    <h2 data-i18n="pp_8_title"></h2>
+    <p data-i18n="pp_8_text"></p>
+  </article>
 </main>
 
 <footer>
@@ -88,10 +96,7 @@
   </div>
 </footer>
 
-<!-- Page translations -->
-<script src="privacy-i18n.js"></script>
-
-<!-- Shared i18n logic -->
-<script src="app.js?v=2"></script>
+<script src="privacy-i18n.js?v=4"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
